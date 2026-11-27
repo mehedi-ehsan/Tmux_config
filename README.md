@@ -41,5 +41,5 @@ source-file ~/.tmux.conf
 ```
 **7. Install plugins**
 
-press `Ctrl + B`, then `Shift + I` → enter = When see successful or done
+press `Ctrl + B`, then `Shift + I` → Enter = When see successful or done
 
