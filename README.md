@@ -7,26 +7,22 @@ sudo apt update
 sudo apt install tmux xclip -y
 ```
 
-**2. Open tmux configuration**
+**2. Open tmux configuration & download plugins**
 
 ```bash
-nano ~/.tmux.conf
+git clone https://github.com/tmux-plugins/tpm ~/.tmux/plugins/tpm
+vi ~/.tmux.conf
 ```
 
 **3. Add the following configuration**
 
 ```bash
-set -g mouse on
-set -g mode-keys vi
-
-bind -T copy-mode-vi MouseDragEnd1Pane send-keys -X copy-pipe-and-cancel "xclip -selection clipboard -in"
-bind -T copy-mode MouseDragEnd1Pane send-keys -X copy-pipe-and-cancel "xclip -selection clipboard -in"
+Download or copy tmux.conf file
 ```
 
 **4. Save the file**
 
-- `Ctrl + O` → Enter
-- `Ctrl + X`
+- `Shift + wq` → Enter
 
 **5. Start tmux**
 
@@ -43,3 +39,7 @@ Run:
 ```bash
 source-file ~/.tmux.conf
 ```
+**7. Install plugins**
+
+press `Ctrl + B`, then `Shift + I` → enter = When see successful or done
+
